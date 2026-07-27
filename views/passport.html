@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>McMenamins Passport Recommender</title>
+  <link rel="stylesheet" href="/passport.css">
+</head>
+<body>
+  <h1>McMenamins Passport Recommender</h1>
+  <p class="subtitle">Nearby, open-now McMenamins locations for your passport — tell me when you've visited one and it'll drop off this list.</p>
+
+  <div id="status-bar">Finding your location…</div>
+
+  <div class="controls">
+    <button id="refresh-location-btn">Re-check my location</button>
+    <label><input type="checkbox" id="filter-open-now"> Open now only</label>
+    <label><input type="checkbox" id="filter-hide-ticketed"> Hide ticketed venues</label>
+    <label><input type="checkbox" id="filter-show-completed"> Show completed</label>
+  </div>
+
+  <div id="location-list"></div>
+
+  <script src="/passport.js"></script>
+</body>
+</html>

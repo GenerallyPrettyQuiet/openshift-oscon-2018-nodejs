@@ -1,0 +1,108 @@
+:root {
+  color-scheme: light dark;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  line-height: 1.4;
+}
+h1 {
+  margin-bottom: 0.25rem;
+}
+.subtitle {
+  color: #666;
+  margin-top: 0;
+}
+#status-bar {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: #f2f2f2;
+  margin-bottom: 1rem;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+}
+button {
+  cursor: pointer;
+  border: 1px solid #999;
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+}
+button.primary {
+  background: #7a1f2b;
+  color: #fff;
+  border-color: #7a1f2b;
+}
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.card.completed {
+  opacity: 0.55;
+}
+.card h3 {
+  margin: 0 0 0.25rem 0;
+}
+.meta {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 0.35rem 0;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  margin-right: 0.3rem;
+}
+.badge.open { background: #dff0d8; color: #3c763d; }
+.badge.closed { background: #f2dede; color: #a94442; }
+.badge.unknown { background: #eee; color: #555; }
+.badge.ticketed { background: #fcf3cf; color: #7d6608; }
+.tip {
+  font-size: 0.85rem;
+  background: #fff8e1;
+  border-left: 3px solid #d4a017;
+  padding: 0.5rem 0.75rem;
+  margin-top: 0.4rem;
+  border-radius: 4px;
+}
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: flex-end;
+  white-space: nowrap;
+}
+.distance {
+  font-weight: bold;
+}
+@media (prefers-color-scheme: dark) {
+  body { background: #1b1b1b; color: #eaeaea; }
+  #status-bar { background: #262626; }
+  .card { border-color: #3a3a3a; }
+  button { background: #2a2a2a; color: #eaeaea; border-color: #555; }
+  .meta { color: #aaa; }
+  .subtitle { color: #aaa; }
+  .tip { background: #332b12; color: #eee; }
+}

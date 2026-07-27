@@ -33,6 +33,17 @@
 
 This example will serve a welcome page and the current hit count as stored in a database.
 
+### McMenamins Passport Recommender
+
+Visit `/passport` for a small tool that helps track the [McMenamins Passport](https://www.mcmenamins.com/about-passport):
+
+- Uses your browser's geolocation to sort nearby McMenamins locations by distance.
+- Flags whether each location is likely open right now (categories are generalized — pubs/hotels/theaters/tasting rooms/resorts each have a typical window — always verify with the location directly since hours shift seasonally and on holidays).
+- Flags ticketed venues (Crystal Ballroom, Lola's Room) and gives free-vs-paid guidance on getting the stamp: watch for McMenamins' free "Passport Open House" events for passport holders, or buy an inexpensive show ticket if one isn't announced.
+- "Mark visited" removes a location from your active list; it's stored in `data/completed.json` (gitignored — personal progress isn't checked into source control) and can be toggled back with "Show completed" / "Mark not visited".
+
+The location list lives in `data/locations.json` — coordinates are city/neighborhood-level estimates, not exact street addresses, and the list covers ~44 well-known flagship properties rather than every single McMenamins location. Edit that file to add locations, fix coordinates, or correct hours as you learn more.
+
 ### OpenShift Origin v3 setup
 
 There are four methods to get started with OpenShift v3:
